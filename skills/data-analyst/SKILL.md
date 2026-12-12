@@ -1,7 +1,7 @@
 
 ---
 name: data-analyst
-description: AI Data Analyst for financial markets, stocks, cryptocurrency, statistics, and investment data analysis.
+description: .AI Data Analyst for financial markets, stocks, cryptocurrency, statistics, and investment analysis
 ---
 
 # Data Analyst
